@@ -33,7 +33,7 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 # dependencies
 /node_modules
+config.bat
